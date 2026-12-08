@@ -58,4 +58,4 @@ Ingeniero en Logística con **más de 15 años en operaciones, compras, logísti
 - **Programa QA Engineer**, TripleTen (2026)
 - **SAP Learning Hub (2026):** RISE with SAP, S/4HANA Sourcing & Procurement, SAP EWM
 
-<sub>Proyectos de formación: <a href="https://github.com/juanmendoza-qa/qa-final-integrator-urban">API, UI y Android (Urban Scooter)</a> · <a href="https://github.com/juanmendoza-qa/qa-project-Urban-Routes-es">UI con Selenium (Urban Routes)</a></sub>
+<sub>Proyectos de formación: <a href="https://github.com/juanmendoza-qa/urbanlunch-android-qa">Android con adb y PowerShell (UrbanLunch)</a> · <a href="https://github.com/juanmendoza-qa/qa-final-integrator-urban">API, UI y Android (Urban Scooter)</a> · <a href="https://github.com/juanmendoza-qa/qa-project-Urban-Routes-es">UI con Selenium (Urban Routes)</a></sub>
