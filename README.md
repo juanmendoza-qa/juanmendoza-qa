@@ -6,7 +6,7 @@ Ingeniero en Logística con **más de 15 años en operaciones, compras, logísti
 
 - 🔭 Actualmente: Coordinador de Operaciones en Saep (Chile)
 - 🧪 Intereses: pruebas de API y UI, CI/CD, seguridad de API, sistemas de IA y ERP
-- 💬 Pregúntame sobre: Playwright, pytest, Postman, Selenium, RAG, SAP PP/MM, Power BI, logística
+- 💬 Pregúntame sobre: Playwright, pytest, Postman, Selenium, evals de IA, SAP PP/MM, Power BI, logística
 - 📫 Contacto: [juan@mendozagomez.cl](mailto:juan@mendozagomez.cl) · [LinkedIn](https://www.linkedin.com/in/juan-o-mendoza-gomez-44700415b) · [Portafolio](https://mendozagomez.cl)
 
 ---
@@ -18,19 +18,22 @@ Ingeniero en Logística con **más de 15 años en operaciones, compras, logísti
 - 4 flujos de UI con Playwright y Page Object Model
 - Cuadre con SQL contra MariaDB: stock, montos y contabilidad
 - GitHub Actions levanta el ERP en Docker y publica reportes y trazas
+- SonarQube Cloud con quality gate en el pipeline
 
-`Python` `pytest` `Playwright` `SQL` `Docker` `GitHub Actions`
+`Python` `pytest` `Playwright` `SQL` `Docker` `GitHub Actions` `SonarQube`
 
 ### 🏦 [parabank-api-qa](https://github.com/juanmendoza-qa/parabank-api-qa) · API de una aplicación bancaria
-- 40 pruebas automatizadas de transferencias, saldos, seguridad e interfaz
-- [14 defectos reportados](https://github.com/juanmendoza-qa/parabank-api-qa/issues) con severidad, pasos y la prueba que los reproduce
+- 50 pruebas automatizadas de transferencias, saldos, seguridad e interfaz
+- Interfaz también con Cypress, en su [propia rama](https://github.com/juanmendoza-qa/parabank-api-qa/tree/feat/cypress)
+- [17 defectos reportados](https://github.com/juanmendoza-qa/parabank-api-qa/issues) con severidad, pasos y la prueba que los reproduce
 - Revisión según OWASP API Security Top 10, colección Postman/Newman y [prueba de carga con k6](https://github.com/juanmendoza-qa/parabank-api-qa/blob/main/carga/REPORTE.md)
 
-`Python` `requests` `Playwright` `Postman` `k6` `OWASP`
+`Python` `requests` `Playwright` `Cypress` `Postman` `k6` `OWASP`
 
 ### 🤖 [Pruebas a un asistente de IA](https://github.com/juanmendoza-qa/parabank-api-qa/blob/main/pruebas-ia/reporte-bancodemo.md) · Banco ficticio
 - 12 casos de inyección de prompts, fuga de datos, alucinación y acciones prohibidas
 - Tres rondas con criterios de aprobación y hallazgos documentados
+- Luego, [evals automatizadas](https://github.com/juanmendoza-qa/parabank-api-qa/blob/main/evals_ia/INFORME.md): 35 casos, comparación de dos prompts y calificadores validados a mano
 
 ### 🏗️ [qa-infra-portfolio](https://github.com/juanmendoza-qa/qa-infra-portfolio) · Pruebas en contenedores
 - Suite pytest en una imagen Docker, ejecutada como Job de Kubernetes
@@ -42,10 +45,10 @@ Ingeniero en Logística con **más de 15 años en operaciones, compras, logísti
 
 | Área | Herramientas |
 |---|---|
-| Automatización | Python, pytest, Playwright, Selenium WebDriver, Page Object Model |
+| Automatización | Python, pytest, Playwright, Selenium WebDriver, Cypress (nivel inicial), Page Object Model |
 | API | REST, requests, Postman, Newman, JSON Schema |
 | Seguridad y rendimiento | OWASP API Security Top 10, k6 |
-| CI/CD e infraestructura | Git, GitHub Actions, Docker, Kubernetes |
+| CI/CD e infraestructura | Git, GitHub Actions, Docker, Kubernetes, SonarQube |
 | Datos y móvil | SQL (MariaDB, PostgreSQL), Android Emulator, adb, Power BI |
 | Negocio | SAP ERP ECC 6.0 (PP, MM), compras en ERPNext |
 
